@@ -2,3 +2,4 @@
 
 This page is intended to provide guidelines for core developers and some contributors to garden GitHub issues.
 
+See [Good First Issues](../Good-First-Issues).
