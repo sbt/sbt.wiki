@@ -125,7 +125,7 @@ This is the status of sbt 1.x migration of [Scala community builds](https://gith
 | [playframework/play-doc](https://github.com/playframework/play-doc)                                                    | 16  | ?           |
 | [http4s/jawn-fs2](https://github.com/http4s/jawn-fs2)                                                                  | 16  | done        | https://github.com/http4s/jawn-fs2/commit/da7a08ebeced962a106
 | [sbt/librarymanagement](https://github.com/sbt/librarymanagement)                                                      | 13  | done   |
-| [typelevel/catalysts](https://github.com/typelevel/catalysts)                                                          | 11  | ?           |
+| [typelevel/catalysts](https://github.com/typelevel/catalysts)                                                          | 11  | done           |
 | [scala/scala-partest](https://github.com/scala/scala-partest)                                                          | 9   | ?           |
 | [olafurpg/metaconfig](https://github.com/olafurpg/metaconfig)                                                          | 9   | ?           |
 | [ornicar/scalalib](https://github.com/ornicar/scalalib)                                                                | 8   | done   |
