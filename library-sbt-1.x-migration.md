@@ -29,7 +29,7 @@ This is the status of sbt 1.x migration of [Scala community builds](https://gith
 | [julien-truffaut/Monocle](https://github.com/julien-truffaut/Monocle)                                                  | 868 | done        | https://github.com/julien-truffaut/Monocle/commit/facb2102e390f6f702a
 | [scalikejdbc/scalikejdbc](https://github.com/scalikejdbc/scalikejdbc)                                                  | 842 | done        |
 | [scala/scala-async](https://github.com/scala/scala-async)                                                              | 832 | ?           |
-| [scopt/scopt](https://github.com/scopt/scopt)                                                                          | 823 | wip         | https://github.com/scopt/scopt/pull/180
+| [scopt/scopt](https://github.com/scopt/scopt)                                                                          | 823 | done        | https://github.com/scopt/scopt/pull/180
 | [nscala-time/nscala-time](https://github.com/nscala-time/nscala-time)                                                  | 735 | ?           |
 | [scalaj/scalaj-http](https://github.com/scalaj/scalaj-http)                                                            | 715 | ?           |
 | [spray/spray-json](https://github.com/spray/spray-json)                                                                | 700 | done        | https://github.com/spray/spray-json/pull/244
