@@ -2,7 +2,7 @@ This is the status of sbt 1.x migration of [Scala community builds](https://gith
 
 | GitHub Page                                                                                                            |Stars | Status     | Details                                                                                                                                                            |
 |------------------------------------------------------------------------------------------------------------------------|-----:| ----------:|--------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| [playframework/playframework](https://github.com/playframework/playframework)                                          | 9987 | ?          |
+| [playframework/playframework](https://github.com/playframework/playframework)                                          | 9987 | reported   | https://github.com/playframework/playframework/issues/8383
 | [akka/akka](https://github.com/akka/akka)                                                                              | 7980 | done       |
 | [scalaz/scalaz](https://github.com/scalaz/scalaz)                                                                      | 3477 | done       |
 | [sbt/sbt](https://github.com/sbt/sbt)                                                                                  | 3379 | done       |
