@@ -145,7 +145,7 @@
 | [timetotrade/sbt-backup](https://github.com/timetotrade/sbt-backup)                                                     |    4 | ?           | ? |
 | [sbt/sbt-javaversioncheck](https://github.com/sbt/sbt-javaversioncheck)                                                 |    3 | ?           | ? |
 | [jpsacha/sbt-install4j](https://github.com/jpsacha/sbt-install4j)                                                       |    3 | ?           | ? |
-| [josephearl/sbt-verify](https://github.com/josephearl/sbt-verify)                                                       |    3 | ?           | ? |
+| [josephearl/sbt-verify](https://github.com/josephearl/sbt-verify)                                                       |    3 | merged      | since version 0.3.0 |
 | [daniel-shuy/scripted-scalatest-sbt-plugin](https://github.com/daniel-shuy/scripted-scalatest-sbt-plugin)               |    3 | merged      | since version 0.2.0 |
 | [seroperson/sbt-crashlytics](https://github.com/seroperson/sbt-crashlytics)                                             |    2 | ?           | ? |
 | [henders/sbt-pillar-plugin](https://github.com/henders/sbt-pillar-plugin)                                               |    2 | ?           | ? |
