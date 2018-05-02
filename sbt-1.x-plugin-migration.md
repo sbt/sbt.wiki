@@ -105,7 +105,7 @@
 | [hmrc/sbt-bobby](https://github.com/hmrc/sbt-bobby)                                                                     |   10 | ?           | ? |
 | [joescii/sbt-js-test](https://github.com/joescii/sbt-js-test)                                                           |   10 | ?           | ? |
 | [stefri/sbt-emberjs](https://github.com/stefri/sbt-emberjs)                                                             |   10 | ?           | ? |
-| [josephearl/sbt-findbugs](https://github.com/josephearl/sbt-findbugs)                                                   |   10 | ?           | ? |
+| [josephearl/sbt-findbugs](https://github.com/josephearl/sbt-findbugs)                                                   |   10 | merged           | since version 2.5.0 |
 | [gilt/sbt-aspectjweaver](https://github.com/gilt/sbt-aspectjweaver)                                                     |   10 | reported    | ? |
 | [qifun/sbt-haxe](https://github.com/qifun/sbt-haxe)                                                                     |    9 | ?           | ? |
 | [softprops/jot](https://github.com/softprops/jot)                                                                       |    9 | ?           | ? |
