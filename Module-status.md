@@ -4,11 +4,9 @@
 * https://github.com/sbt/io/releases
 * https://bintray.com/sbt/maven-releases/io
 
-### stable branch 1.1.x
+### latest
 
-* 1.1.5
-
-https://github.com/sbt/io/releases/tag/v1.1.4
+* ![io version](http://img.shields.io/maven-central/v/org.scala-sbt/io_2.12.svg)
 
 ## [sbt/util](https://github.com/sbt/util)
 
@@ -16,19 +14,19 @@ https://github.com/sbt/io/releases/tag/v1.1.4
 * https://github.com/sbt/util/releases
 * https://bintray.com/sbt/maven-releases/util
 
-### stable branch
+### latest
 
-* 1.1.3
+* ![util version](https://img.shields.io/maven-central/v/org.scala-sbt/util-cache_2.12.svg)
 
-## [sbt/librarymanagement](https://github.com/sbt/librarymanagement)
+## [sbt/librarymanagement](http://github.com/sbt/librarymanagement)
 
 * https://github.com/sbt/librarymanagement/pulls
 * https://github.com/sbt/librarymanagement/releases
 * https://bintray.com/sbt/maven-releases/librarymanagement
 
-### stable branch 1.1.x
+### latest
 
-* 1.1.4
+* ![lm version](http://img.shields.io/maven-central/v/org.scala-sbt/librarymanagement-core_2.12.svg)
 
 ## [sbt/zinc](https://github.com/sbt/zinc)
 
@@ -36,13 +34,9 @@ https://github.com/sbt/io/releases/tag/v1.1.4
 * https://github.com/sbt/zinc/releases
 * https://bintray.com/sbt/maven-releases/zinc
 
-### stable branch 1.1.x
+### latest
 
-* 1.1.3
-
-### dev branch 1.x
-
-??
+* ![zinc version](http://img.shields.io/maven-central/v/org.scala-sbt/zinc_2.12.svg)
 
 ## [sbt/sbt](https://github.com/sbt/sbt)
 
@@ -50,9 +44,9 @@ https://github.com/sbt/io/releases/tag/v1.1.4
 * https://github.com/sbt/sbt/releases
 * https://bintray.com/sbt/maven-releases/sbt/
 
-### stable branch 1.1.x
+### latest
 
-* 1.1.1
+* ![sbt version](http://img.shields.io/maven-central/v/org.scala-sbt/sbt.svg)
 
 ### dev branch 1.x
 
