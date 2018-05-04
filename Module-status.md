@@ -6,7 +6,7 @@
 
 ### latest
 
-* ![io version](http://img.shields.io/maven-central/v/org.scala-sbt/io_2.12.svg)
+* ![io version](https://img.shields.io/maven-central/v/org.scala-sbt/io_2.12.svg)
 
 ## [sbt/util](https://github.com/sbt/util)
 
@@ -26,7 +26,7 @@
 
 ### latest
 
-* ![lm version](http://img.shields.io/maven-central/v/org.scala-sbt/librarymanagement-core_2.12.svg)
+* ![lm version](https://img.shields.io/maven-central/v/org.scala-sbt/librarymanagement-core_2.12.svg)
 
 ## [sbt/zinc](https://github.com/sbt/zinc)
 
@@ -36,7 +36,7 @@
 
 ### latest
 
-* ![zinc version](http://img.shields.io/maven-central/v/org.scala-sbt/zinc_2.12.svg)
+* ![zinc version](https://img.shields.io/maven-central/v/org.scala-sbt/zinc_2.12.svg)
 
 ## [sbt/sbt](https://github.com/sbt/sbt)
 
@@ -46,7 +46,7 @@
 
 ### latest
 
-* ![sbt version](http://img.shields.io/maven-central/v/org.scala-sbt/sbt.svg)
+* ![sbt version](https://img.shields.io/maven-central/v/org.scala-sbt/sbt.svg)
 
 ### dev branch 1.x
 
