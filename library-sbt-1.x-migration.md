@@ -79,7 +79,7 @@ This is the status of sbt 1.x migration of [Scala community builds](https://gith
 | [lihaoyi/acyclic](https://github.com/lihaoyi/acyclic)                                                                  | 181 | ?           |
 | [underscoreio/doodle](https://github.com/underscoreio/doodle)                                                          | 159 | done        | https://github.com/underscoreio/doodle/pull/61
 | [lomigmegard/akka-http-cors](https://github.com/lomigmegard/akka-http-cors)                                            | 150 | done        |
-| [kxbmap/configs](https://github.com/kxbmap/configs)                                                                    | 147 | ?           |
+| [kxbmap/configs](https://github.com/kxbmap/configs)                                                                    | 147 | done        | https://github.com/kxbmap/configs/commit/ec52a238cefe1215f
 | [lightbend/migration-manager](https://github.com/lightbend/migration-manager)                                          | 146 | ?           |
 | [typelevel/machinist](https://github.com/typelevel/machinist)                                                          | 145 | done           | https://github.com/typelevel/machinist/pull/20
 | [rssh/scala-gopher](https://github.com/rssh/scala-gopher)                                                              | 143 | ?           |
