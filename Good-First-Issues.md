@@ -29,5 +29,5 @@ Steps:
 5. **Background** (optional): Explain the code's behaviour, structure, or context
 
 It's common that it takes longer to write mentoring instructions than to fix it yourself (as an experienced
-maintainer) - this is an investiment in [making sbt easier to contribute to][] and a potential long-term
+maintainer) - this is an investment in [making sbt easier to contribute to][] and a potential long-term
 contributor, possibly maintainer.
