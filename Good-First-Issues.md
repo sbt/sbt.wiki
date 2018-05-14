@@ -25,7 +25,7 @@ Steps:
 1. **Links**: Link to the relevant code, PRs, issue threads, docs, etc
 2. **Solution**: Add comments/hints on how to resolve the issue (and non-solutions)
 3. **Testing**: Try and give testing tips, ideally link to prior art
-4. **Motivation** (optional): Explain the change's relevance or purpose (to motivate the contribution)
+4. **Motivation** (optional): Explain the change's relevance or purpose
 5. **Background** (optional): Explain the code's behaviour, structure, or context
 
 It's common that it takes longer to write mentoring instructions than to fix it yourself (as an experienced
