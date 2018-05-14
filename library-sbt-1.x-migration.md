@@ -35,7 +35,7 @@ This is the status of sbt 1.x migration of [Scala community builds](https://gith
 | [spray/spray-json](https://github.com/spray/spray-json)                                                                | 700 | done        | https://github.com/spray/spray-json/pull/244
 | [unfiltered/unfiltered](https://github.com/unfiltered/unfiltered)                                                      | 693 | done        |
 | [scalatest/scalatest](https://github.com/scalatest/scalatest)                                                          | 626 | ?           |
-| [etorreborre/specs2](https://github.com/etorreborre/specs2)                                                            | 601 | ?           |
+| [etorreborre/specs2](https://github.com/etorreborre/specs2)                                                            | 601 | done        | https://github.com/etorreborre/specs2/commit/ebc48e9276570c6d5
 | [lihaoyi/fastparse](https://github.com/lihaoyi/fastparse)                                                              | 577 | ?           |
 | [mpilquist/simulacrum](https://github.com/mpilquist/simulacrum)                                                        | 570 | done        | https://github.com/mpilquist/simulacrum/pull/98
 | [scalameta/scalameta](https://github.com/scalameta/scalameta)                                                          | 570 | ?           |
