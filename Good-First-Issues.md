@@ -12,7 +12,7 @@
 To label an issue as a [good first issue][] it should:
 
 * follow the [issue template](https://raw.githubusercontent.com/sbt/sbt/1.x/ISSUE_TEMPLATE.md)
-* be an accepted feature/enhancement request or a confirmed (ideally reproduceable) bug
+* be an accepted feature/enhancement request or a confirmed (ideally reproducible) bug
 * be approachable by a first time contributor, a good measure is it should takes a maintainer 20 minutes to
   resolve (which translates to 1-2 hours for a newcomer)
 
