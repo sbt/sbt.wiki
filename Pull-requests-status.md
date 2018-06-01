@@ -1,3 +1,7 @@
+[All open sbt modules PRs, by least recently updated][all-prs]
+
+[all-prs]: https://github.com/pulls?utf8=%E2%9C%93&q=is%3Apr+is%3Aopen+sort%3Aupdated-asc+repo%3Asbt%2Fsbt+repo%3Asbt%2Fzinc+repo%3Asbt%2Flibrarymanagement+repo%3Asbt%2Futil+repo%3Asbt%2Fio
+
 * [sbt/sbt][]  [![sbt-prs-b][]][sbt-prs]
 * [sbt/zinc][] [![zinc-prs-b][]][zinc-prs]
 * [sbt/lm][]   [![lm-prs-b][]][lm-prs]
