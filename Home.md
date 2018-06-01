@@ -9,7 +9,7 @@ See [Pages] for the list of current pages.
 - [Module status](Module-status)
 - [Module release sync](Module-release-sync)
 - [Pull requests status](Pull-requests-status)
-- [Repos][]
+- [Repos](Repos)
 - [sbt 1.x plugin migration]
 - [library sbt 1.x migration]
 
