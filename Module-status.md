@@ -1,8 +1,8 @@
-* [sbt/sbt][] [![sbt-mvn-b][]][sbt-mvn] [![sbt-rel-b][]][sbt-rel] [![sbt-prs-b][]][sbt-prs]
-* [sbt/zinc][] [![zinc-mvn-b][]][zinc-mvn] [![zinc-rel-b][]][zinc-rel] [![zinc-prs-b][]][zinc-prs]
-* [sbt/lm][] [![lm-mvn-b][]][lm-mvn] [![lm-rel-b][]][lm-rel] [![lm-prs-b][]][lm-prs]
-* [sbt/util][] [![util-mvn-b][]][util-mvn] [![util-rel-b][]][util-rel] [![util-prs-b][]][util-prs]
-* [sbt/io][] [![io-mvn-b][]][io-mvn] [![io-rel-b][]][io-rel] [![io-prs-b][]][io-prs]
+* [sbt/sbt][]  [![sbt-mvn-b][]][sbt-mvn]   [![sbt-rel-b][]][sbt-rel]
+* [sbt/zinc][] [![zinc-mvn-b][]][zinc-mvn] [![zinc-rel-b][]][zinc-rel]
+* [sbt/lm][]   [![lm-mvn-b][]][lm-mvn]     [![lm-rel-b][]][lm-rel]
+* [sbt/util][] [![util-mvn-b][]][util-mvn] [![util-rel-b][]][util-rel]
+* [sbt/io][]   [![io-mvn-b][]][io-mvn]     [![io-rel-b][]][io-rel]
 
 [sbt/sbt]: https://github.com/sbt/sbt
 [sbt-rel]: https://github.com/sbt/sbt/releases/latest
