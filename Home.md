@@ -6,11 +6,11 @@ See [Pages] for the list of current pages.
 
 ### sbt 1.x development
 
-- [Module-status]
+- [Module status](Module-status)
+- [Pull requests status](Pull-requests-status)
 - [sbt 1.x plugin migration]
 - [library sbt 1.x migration]
 
-[Module-status]: Module-status
 [sbt 1.x plugin migration]: sbt-1.x-plugin-migration
 [library sbt 1.x migration]: library-sbt-1.x-migration
 [README]: https://github.com/sbt/sbt
