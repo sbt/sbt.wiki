@@ -54,9 +54,9 @@ As such, from time to time older issues (especially feature requests) should be 
 
 ### Good First Issues
 
-See [Good First Issues](../Good-First-Issues).
+See [Good First Issues](Good-First-Issues).
 
 ### "Choice of forum" problem
 
-See ["Choice of forum" problem](../"Choice-of-forum"-problem)
+See ["Choice of forum" problem]("Choice-of-forum"-problem)
 
