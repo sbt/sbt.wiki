@@ -43,6 +43,11 @@ The third phase is recognizing the severity of the issue. A contributor could he
 
 In the fourth phase, we jump into _solution space_ and start adding more analysis to find out the cause, and seek for the bug fix. A useful information is figuring out _when_ the problem started happening, and _which pull request or commits_ introduced the issue. Once they are identified, the source code that was touched in the pull request is likely the first place you would look into for the fix. If you are familiar with the sbt code base, guiding a potential contributor about these information could be helpful. Be sure to use "may" or "might" if it's a guess.
 
+#### Culling out no longer relevant issues
+
+GitHub issue should be used mostly to track bugs and ready-to-go tasks.
+As such, from time to time older issues (especially feature requests) should be reviewed and closed when it's been inactive.
+
 ### "Help wanted" label
 
 
