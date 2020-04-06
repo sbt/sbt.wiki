@@ -28,7 +28,7 @@
 
 ### Compare 1.3.x
 
-- https://github.com/sbt/io/compare/v1.3.3...1.3.x
+- https://github.com/sbt/io/compare/v1.3.4...1.3.x
 - https://github.com/sbt/util/compare/v1.3.3...1.3.x
 - https://github.com/sbt/librarymanagement/compare/v1.3.1...1.3.x
 - https://github.com/sbt/zinc/compare/v1.3.5...1.3.x
