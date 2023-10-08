@@ -26,13 +26,6 @@
 [io-mvn]: https://search.maven.org/#search|ga|1|g:"org.scala-sbt"%20AND%20a:"io_2.12"
 [io-mvn-b]: https://img.shields.io/maven-central/v/org.scala-sbt/io_2.12.svg
 
-### Compare 1.3.x
-
-- https://github.com/sbt/io/compare/v1.3.4...1.3.x
-- https://github.com/sbt/util/compare/v1.3.3...1.3.x
-- https://github.com/sbt/librarymanagement/compare/v1.3.2...1.3.x
-- https://github.com/sbt/zinc/compare/v1.3.5...1.3.x
-- https://github.com/sbt/sbt/compare/v1.3.9...1.3.x
 
 ### See also
 
