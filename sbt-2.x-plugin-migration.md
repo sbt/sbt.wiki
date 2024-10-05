@@ -4,6 +4,32 @@ Sources:
 - [sbt 1.x plugins on Scaladex](https://index.scala-lang.org/search?platforms=sbt1.0)
 - See also <https://www.scala-sbt.org/2.x/docs/en/changes/migrating-from-sbt-1.x.html>
 
+### dependency trees
+
+Here are non-exhaustive trees of plugin-to-plugin dependencies
+
+```
++-org.playframework:sbt-plugin:3.0.5
+  +-com.github.sbt:sbt-js-engine:1.3.9
+  | +-com.github.sbt:sbt-web:1.5.8
+  +-com.github.sbt:sbt-native-packager:1.10.0
+  +-com.github.sbt:sbt-web:1.5.8
+  +-org.playframework.twirl:sbt-twirl:2.0.7
+  +-org.playframework:sbt-routes-compiler_2.12:3.0.5 [S]
+
++-com.github.sbt:sbt-ci-release:1.5.10
+  +-com.dwijnand:sbt-dynver:4.1.1
+  +-com.github.sbt:sbt-pgp:2.1.2
+  +-com.typesafe.sbt:sbt-git:1.0.2
+  +-org.xerial.sbt:sbt-sonatype:3.9.10
+
++-com.typesafe.sbt:sbt-ghpages:0.6.3
+  +-com.typesafe.sbt:sbt-git:1.0.2
+  +-com.typesafe.sbt:sbt-site:1.3.2
+    +-com.lightbend.paradox:sbt-paradox:0.3.2
+      +-com.typesafe.sbt:sbt-web:1.4.2
+```
+
 ## sbt 2.0.0-M2
 
 | GitHub Page                                                                                                             |Stars | Details      |
