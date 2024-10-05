@@ -22,7 +22,7 @@ Sources:
 | sbt/sbt-native-packager  | 1595 | ?  | |
 | sofwaremill/tapir | 1354 | ?  | |
 | scalikejdbc/scalikejdbc  | 1261 | ?  | |
-| wartremover/wartremover  | 1079 | ?  | |
+| wartremover/wartremover  | 1079 | ?  | https://github.com/sbt/sbt/issues/7707 |
 | spray/sbt-revolver  | 847 | ?  | |
 | sbt/sbt-jmh  | 790 | ?  | |
 | rtimush/sbt-updates  | 759 | ?  | |
