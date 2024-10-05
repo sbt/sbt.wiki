@@ -3,6 +3,9 @@ See [Pages] for the list of current pages.
 
 **The user documentation for sbt is located at <https://scala-sbt.org>.**
 
+### sbt 2.x development
+
+- [sbt 2.x plugin migration](sbt-2.x-plugin-migration)
 
 ### sbt 1.x development
 
