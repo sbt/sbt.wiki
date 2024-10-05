@@ -1,5 +1,9 @@
+### Disclaimer
 
-Sources:
+While sbt 2.x is in its beta (`2.0.0-Mx`), which we hope to release at some regular cadence, we do not promise to keep the compatibility.
+In other words, until the final 2.0.0 comes out, we'd be regularly burning down the 2.x plugin ecosystem.
+
+### Sources:
 - https://gist.github.com/eed3si9n/ea4ceef0c5e5c07d6e62c87bea029f88
 - [sbt 1.x plugins on Scaladex](https://index.scala-lang.org/search?platforms=sbt1.0)
 - See also <https://www.scala-sbt.org/2.x/docs/en/changes/migrating-from-sbt-1.x.html>
