@@ -1,7 +1,7 @@
 This wiki is for developer documentation, proposals, and similar pages.
 See [Pages] for the list of current pages.
 
-**The user documentation for sbt is located at <http://scala-sbt.org>.**
+**The user documentation for sbt is located at <https://scala-sbt.org>.**
 
 
 ### sbt 1.x development
