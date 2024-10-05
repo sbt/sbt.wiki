@@ -21,7 +21,7 @@ Sources:
 | sbt/sbt-assembly  | 1950 | ?  | |
 | sbt/sbt-native-packager  | 1595 | ?  | |
 | sofwaremill/tapir | 1354 | ?  | |
-| scalikejdbc/scalikejdbc  | 1261 | ?  | |
+| scalikejdbc/scalikejdbc  | 1261 | ?  | https://github.com/scalikejdbc/scalikejdbc/pull/2328 |
 | wartremover/wartremover  | 1079 | ?  | https://github.com/sbt/sbt/issues/7707 |
 | spray/sbt-revolver  | 847 | ?  | |
 | sbt/sbt-jmh  | 790 | ?  | |
