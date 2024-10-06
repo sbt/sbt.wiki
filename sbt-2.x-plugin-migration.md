@@ -71,7 +71,7 @@ Here are non-exhaustive trees of plugin-to-plugin dependencies
 | eed3si9n/scalaxb  | 335 | ?  | |
 | xerial/sbt-sonatype  | 334 | ?  | |
 | 47degrees/sbt-microsites  | 320 | ?  | |
-| sbt/sbt-dynver  | 300 | ?  | |
+| sbt/sbt-dynver  | 300 | ?  | https://github.com/sbt/sbt-dynver/pull/305 |
 | cb372/sbt-explicit-dependencies  | 287 | ?  | |
 | albuch/sbt-dependency-check  | 266 | ?  | |
 | sbt/sbt-scalariform  | 258 | ?  | |
