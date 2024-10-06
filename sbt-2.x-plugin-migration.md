@@ -118,7 +118,7 @@ Here are non-exhaustive trees of plugin-to-plugin dependencies
 | sbt/sbt-aspectj  | 72 | ?  | |
 | JetBrains/sbt-structure  | 72 | ?  | |
 | localytics/sbt-dynamodb  | 70 | ?  | |
-| sbt/contraband  | 67 | ?  | |
+| sbt/contraband  | 67 | ?  | https://github.com/sbt/contraband/pull/182 |
 | tototoshi/sbt-musical  | 63 | ?  | |
 | sbt/sbt-s3  | 63 | ?  | |
 | sonar-scala/sbt-sonar  | 62 | ?  | |
