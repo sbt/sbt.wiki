@@ -38,6 +38,8 @@ Here are non-exhaustive trees of plugin-to-plugin dependencies
 
 | GitHub Page                                                                                                             |Stars | Details      |
 |-------------------------------------------------------------------------------------------------------------------------|-----:| -----------:|
+| sbt/sbt-assembly  | 1950 | `addSbtPlugin("com.eed3si9n" % "sbt-assembly" % "2.3.0")
+` |
 | sbt/sbt-pgp  | 142 | `addSbtPlugin("com.github.sbt" % "sbt-pgp" % "2.3.0")`  |
 
 ## Remaining
@@ -48,7 +50,6 @@ Here are non-exhaustive trees of plugin-to-plugin dependencies
 | scala-js/scala-js  | 4569 | ?  | |
 | scala-native/scala-native  | 4477 | ?  | |
 | scalameta/metals  | 2081 | ?  | |
-| sbt/sbt-assembly  | 1950 | in progress  | https://github.com/sbt/sbt-assembly/pull/533 |
 | sbt/sbt-native-packager  | 1595 | ?  | |
 | sofwaremill/tapir | 1354 | ?  | |
 | scalikejdbc/scalikejdbc  | 1261 | ?  | https://github.com/scalikejdbc/scalikejdbc/pull/2328 |
