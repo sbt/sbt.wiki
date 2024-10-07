@@ -40,6 +40,7 @@ Here are non-exhaustive trees of plugin-to-plugin dependencies
 |-------------------------------------------------------------------------------------------------------------------------|-----:| -----------:|
 | sbt/sbt-assembly  | 1950 | `addSbtPlugin("com.eed3si9n" % "sbt-assembly" % "2.3.0")` |
 | sbt/sbt-pgp  | 142 | `addSbtPlugin("com.github.sbt" % "sbt-pgp" % "2.3.0")`  |
+| sbt/contraband  | 67 | `addSbtPlugin("org.scala-sbt" % "sbt-contraband" % "0.6.0")` |
 
 ## Remaining
 
@@ -118,7 +119,6 @@ Here are non-exhaustive trees of plugin-to-plugin dependencies
 | sbt/sbt-aspectj  | 72 | ?  | |
 | JetBrains/sbt-structure  | 72 | ?  | |
 | localytics/sbt-dynamodb  | 70 | ?  | |
-| sbt/contraband  | 67 | ?  | https://github.com/sbt/contraband/pull/182 |
 | tototoshi/sbt-musical  | 63 | ?  | |
 | sbt/sbt-s3  | 63 | ?  | |
 | sonar-scala/sbt-sonar  | 62 | ?  | |
