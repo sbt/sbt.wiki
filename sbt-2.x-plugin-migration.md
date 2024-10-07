@@ -64,7 +64,7 @@ Here are non-exhaustive trees of plugin-to-plugin dependencies
 | scoverage/sbt-scoverage  | 649 | ?  | |
 | sbt/sbt-release  | 643 | ?  | |
 | sbt/sbt-buildinfo  | 552 | ?  | |
-| playframework/twirl  | 547 | ?  | https://github.com/playframework/twirl/pull/840 |
+| playframework/twirl  | 547 | :heavy_check_mark: v2.1.0-M2  | https://github.com/playframework/twirl/pull/840 |
 | xerial/sbt-pack  | 495 | ?  | |
 | typelevel/Laika  | 414 | ?  | |
 | typelevel/sbt-tpolecat  | 388 | ?  | |
