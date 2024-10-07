@@ -41,6 +41,7 @@ Here are non-exhaustive trees of plugin-to-plugin dependencies
 | sbt/sbt-assembly  | 1950 | `addSbtPlugin("com.eed3si9n" % "sbt-assembly" % "2.3.0")` |
 | sbt/sbt-pgp  | 142 | `addSbtPlugin("com.github.sbt" % "sbt-pgp" % "2.3.0")`  |
 | sbt/contraband  | 67 | `addSbtPlugin("org.scala-sbt" % "sbt-contraband" % "0.6.0")` |
+| sbt/sbt-nocomma  | 13 | `addSbtPlugin("com.eed3si9n" % "sbt-nocomma" % "0.1.2")` |
 
 ## Remaining
 
@@ -162,7 +163,6 @@ Here are non-exhaustive trees of plugin-to-plugin dependencies
 | sbt/sbt-jcstress  | 19 | ?  | |
 | jeffreyolchovy/sbt-check  | 19 | ?  | |
 | xuwei-k/sbt-jshell  | 14 | ?  | |
-| sbt/sbt-nocomma  | 13 | ?  | https://github.com/sbt/sbt-nocomma/pull/9 |
 | johanandren/sbt-taglist  | 13 | ?  | |
 | sbt/sbt-houserules  | 12 | ?  | |
 | scalaprops/sbt-scalaprops  | 12 | ?  | |
