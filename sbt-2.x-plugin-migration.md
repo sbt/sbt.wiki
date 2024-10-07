@@ -161,6 +161,7 @@ Here are non-exhaustive trees of plugin-to-plugin dependencies
 | sbt/sbt-jcstress  | 19 | ?  | |
 | jeffreyolchovy/sbt-check  | 19 | ?  | |
 | xuwei-k/sbt-jshell  | 14 | ?  | |
+| sbt/sbt-nocomma  | 13 | ?  | https://github.com/sbt/sbt-nocomma/pull/9 |
 | johanandren/sbt-taglist  | 13 | ?  | |
 | sbt/sbt-houserules  | 12 | ?  | |
 | scalaprops/sbt-scalaprops  | 12 | ?  | |
