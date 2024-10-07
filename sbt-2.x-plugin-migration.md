@@ -39,6 +39,7 @@ Here are non-exhaustive trees of plugin-to-plugin dependencies
 | GitHub Page                                                                                                             |Stars | Details      |
 |-------------------------------------------------------------------------------------------------------------------------|-----:| -----------:|
 | sbt/sbt-assembly  | 1950 | `addSbtPlugin("com.eed3si9n" % "sbt-assembly" % "2.3.0")` |
+| playframework/twirl  | 547 | `addSbtPlugin("org.playframework.twirl" % "sbt-twirl" % "2.1.0-M2")` |
 | sbt/sbt-pgp  | 142 | `addSbtPlugin("com.github.sbt" % "sbt-pgp" % "2.3.0")`  |
 | sbt/contraband  | 67 | `addSbtPlugin("org.scala-sbt" % "sbt-contraband" % "0.6.0")` |
 | xuwei-k/sbt-class-diagram  | 99 | `addSbtPlugin("com.github.xuwei-k" % "sbt-class-diagram" % "0.3.0")` |
@@ -64,7 +65,6 @@ Here are non-exhaustive trees of plugin-to-plugin dependencies
 | scoverage/sbt-scoverage  | 649 | ?  | |
 | sbt/sbt-release  | 643 | ?  | |
 | sbt/sbt-buildinfo  | 552 | ?  | |
-| playframework/twirl  | 547 | :heavy_check_mark: v2.1.0-M2  | https://github.com/playframework/twirl/pull/840 |
 | xerial/sbt-pack  | 495 | ?  | |
 | typelevel/Laika  | 414 | ?  | |
 | typelevel/sbt-tpolecat  | 388 | ?  | |
