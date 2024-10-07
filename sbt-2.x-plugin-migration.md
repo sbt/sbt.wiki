@@ -71,7 +71,7 @@ Here are non-exhaustive trees of plugin-to-plugin dependencies
 | earldouglas/sbt-war  | 382 | ?  | |
 | iheartradio/play-swagger  | 403 | ?  | |
 | sbt/sbt-web  | 368 | ?  | |
-| sbt/sbt-git  | 345 | ?  | |
+| sbt/sbt-git  | 345 | ?  | https://github.com/sbt/sbt-git/pull/255 |
 | eed3si9n/scalaxb  | 335 | ?  | |
 | xerial/sbt-sonatype  | 334 | ?  | |
 | 47degrees/sbt-microsites  | 320 | ?  | |
