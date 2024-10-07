@@ -41,6 +41,7 @@ Here are non-exhaustive trees of plugin-to-plugin dependencies
 | sbt/sbt-assembly  | 1950 | `addSbtPlugin("com.eed3si9n" % "sbt-assembly" % "2.3.0")` |
 | sbt/sbt-pgp  | 142 | `addSbtPlugin("com.github.sbt" % "sbt-pgp" % "2.3.0")`  |
 | sbt/contraband  | 67 | `addSbtPlugin("org.scala-sbt" % "sbt-contraband" % "0.6.0")` |
+| xuwei-k/sbt-class-diagram  | 99 | `addSbtPlugin("com.github.xuwei-k" % "sbt-class-diagram" % "0.3.0")` |
 | sbt/sbt-nocomma  | 13 | `addSbtPlugin("com.eed3si9n" % "sbt-nocomma" % "0.1.2")` |
 
 ## Remaining
@@ -106,7 +107,6 @@ Here are non-exhaustive trees of plugin-to-plugin dependencies
 | sbt/sbt-boilerplate  | 109 | ?  | |
 | agemooij/sbt-prompt  | 109 | ?  | |
 | gatling/gatling-sbt-plugin  | 108 | ?  | |
-| xuwei-k/sbt-class-diagram  | 99 | ?  | |
 | sbt/sbt-proguard  | 98 | ?  | |
 | sbt/sbt-ghpages  | 91 | ?  | |
 | ThoughtWorksInc/sbt-api-mappings  | 90 | ?  | |
