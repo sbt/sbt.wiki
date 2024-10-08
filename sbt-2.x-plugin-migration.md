@@ -49,7 +49,7 @@ Here are non-exhaustive trees of plugin-to-plugin dependencies
 
 | GitHub Page                                                                                                             |Stars | Status      | Details                                                                                                                                                            |
 |-------------------------------------------------------------------------------------------------------------------------|-----:| -----------:|--------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| playframework/playframework | 12534 | ?  | |
+| playframework/playframework | 12534 | draft | https://github.com/playframework/playframework/pull/12897 |
 | scala-js/scala-js  | 4569 | branch | https://github.com/sbt/sbt/issues/7698#issuecomment-2374439991 |
 | scala-native/scala-native  | 4477 | ?  | |
 | scalameta/metals  | 2081 | ?  | |
