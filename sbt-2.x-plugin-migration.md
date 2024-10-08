@@ -90,7 +90,7 @@ Here are non-exhaustive trees of plugin-to-plugin dependencies
 | vmunier/sbt-web-scalajs  | 194 | ?  | |
 | sbt/sbt-header  | 187 | ?  | |
 | tkawachi/sbt-doctest  | 182 | ?  | |
-| Tapad/sbt-docker-compose  | 178 | ?  | |
+| Tapad/sbt-docker-compose  | 178 | ?  | archived repository |
 | sbt/sbt-site  | 174 | ?  | |
 | sbt/sbt-protobuf  | 173 | ?  | |
 | thesamet/sbt-protoc  | 168 | ?  | |
