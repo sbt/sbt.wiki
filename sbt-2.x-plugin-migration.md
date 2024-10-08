@@ -50,13 +50,13 @@ Here are non-exhaustive trees of plugin-to-plugin dependencies
 | GitHub Page                                                                                                             |Stars | Status      | Details                                                                                                                                                            |
 |-------------------------------------------------------------------------------------------------------------------------|-----:| -----------:|--------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | playframework/playframework | 12534 | ?  | |
-| scala-js/scala-js  | 4569 | ?  | |
+| scala-js/scala-js  | 4569 | branch | https://github.com/sbt/sbt/issues/7698#issuecomment-2374439991 |
 | scala-native/scala-native  | 4477 | ?  | |
 | scalameta/metals  | 2081 | ?  | |
 | sbt/sbt-native-packager  | 1595 | ?  | |
 | sofwaremill/tapir | 1354 | ?  | |
-| scalikejdbc/scalikejdbc  | 1261 | ?  | https://github.com/scalikejdbc/scalikejdbc/pull/2328 |
-| wartremover/wartremover  | 1079 | ?  | https://github.com/wartremover/wartremover/issues/1113 |
+| scalikejdbc/scalikejdbc  | 1261 | unreleased | https://github.com/scalikejdbc/scalikejdbc/pull/2328 |
+| wartremover/wartremover  | 1079 | issue | https://github.com/wartremover/wartremover/issues/1113 |
 | spray/sbt-revolver  | 847 | ?  | |
 | sbt/sbt-jmh  | 790 | ?  | |
 | rtimush/sbt-updates  | 759 | ?  | |
@@ -64,18 +64,18 @@ Here are non-exhaustive trees of plugin-to-plugin dependencies
 | sbt/sbt-eclipse  | 717 | ?  | |
 | scoverage/sbt-scoverage  | 649 | ?  | |
 | sbt/sbt-release  | 643 | ?  | |
-| sbt/sbt-buildinfo  | 552 | ?  | |
+| sbt/sbt-buildinfo  | 552 | branch | https://github.com/sbt/sbt/issues/7698#issuecomment-2374345604 |
 | xerial/sbt-pack  | 495 | ?  | |
 | typelevel/Laika  | 414 | ?  | |
-| typelevel/sbt-tpolecat  | 388 | ?  | |
+| typelevel/sbt-tpolecat  | 388 | draft | https://github.com/typelevel/sbt-tpolecat/pull/239 |
 | earldouglas/sbt-war  | 382 | ?  | |
 | iheartradio/play-swagger  | 403 | ?  | |
 | sbt/sbt-web  | 368 | ?  | |
-| sbt/sbt-git  | 345 | ?  | https://github.com/sbt/sbt-git/pull/256 |
+| sbt/sbt-git  | 345 | pull-request | https://github.com/sbt/sbt-git/pull/256 |
 | eed3si9n/scalaxb  | 335 | ?  | |
 | xerial/sbt-sonatype  | 334 | ?  | |
 | 47degrees/sbt-microsites  | 320 | ?  | |
-| sbt/sbt-dynver  | 300 | ?  | https://github.com/sbt/sbt-dynver/pull/305 |
+| sbt/sbt-dynver  | 300 | draft | https://github.com/sbt/sbt-dynver/pull/305 |
 | cb372/sbt-explicit-dependencies  | 287 | ?  | |
 | albuch/sbt-dependency-check  | 266 | ?  | |
 | sbt/sbt-scalariform  | 258 | ?  | |
