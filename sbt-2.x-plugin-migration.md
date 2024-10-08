@@ -64,7 +64,7 @@ Here are non-exhaustive trees of plugin-to-plugin dependencies
 | sbt/sbt-eclipse  | 717 | ?  | |
 | scoverage/sbt-scoverage  | 649 | ?  | |
 | sbt/sbt-release  | 643 | ?  | |
-| sbt/sbt-buildinfo  | 552 | branch | https://github.com/sbt/sbt/issues/7698#issuecomment-2374345604 |
+| sbt/sbt-buildinfo  | 552 | draft | https://github.com/sbt/sbt-buildinfo/pull/207 |
 | xerial/sbt-pack  | 495 | ?  | |
 | typelevel/Laika  | 414 | ?  | |
 | typelevel/sbt-tpolecat  | 388 | draft | https://github.com/typelevel/sbt-tpolecat/pull/239 |
