@@ -104,7 +104,7 @@ Here are non-exhaustive trees of plugin-to-plugin dependencies
 | sbt/sbt-unidoc  | 124 | ?  | |
 | sbt/sbt-jacoco  | 123 | ?  | |
 | ohnosequences/sbt-s3-resolver  | 117 | ?  | |
-| heroku/heroku-sbt-plugin  | 111 | ?  | |
+| heroku/heroku-sbt-plugin  | 111 | ?  | archived repository |
 | sbt/sbt-boilerplate  | 109 | ?  | |
 | agemooij/sbt-prompt  | 109 | ?  | |
 | gatling/gatling-sbt-plugin  | 108 | ?  | |
