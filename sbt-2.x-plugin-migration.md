@@ -55,7 +55,7 @@ Here are non-exhaustive trees of plugin-to-plugin dependencies
 | scalameta/metals  | 2081 | ?  | |
 | sbt/sbt-native-packager  | 1595 | ?  | |
 | sofwaremill/tapir | 1354 | ?  | |
-| scalikejdbc/scalikejdbc  | 1261 | unreleased | https://github.com/scalikejdbc/scalikejdbc/pull/2328 |
+| scalikejdbc/scalikejdbc  | 1261 | merged | https://github.com/scalikejdbc/scalikejdbc/pull/2328 |
 | wartremover/wartremover  | 1079 | issue | https://github.com/wartremover/wartremover/issues/1113 |
 | spray/sbt-revolver  | 847 | ?  | |
 | sbt/sbt-jmh  | 790 | ?  | |
@@ -71,12 +71,13 @@ Here are non-exhaustive trees of plugin-to-plugin dependencies
 | earldouglas/sbt-war  | 382 | ?  | |
 | iheartradio/play-swagger  | 403 | ?  | |
 | sbt/sbt-web  | 368 | ?  | |
-| sbt/sbt-git  | 345 | pull-request | https://github.com/sbt/sbt-git/pull/256 |
+| sbt/sbt-git  | 345 | merged | https://github.com/sbt/sbt-git/pull/256 |
 | eed3si9n/scalaxb  | 335 | ?  | |
-| xerial/sbt-sonatype  | 334 | ?  | |
+| xerial/sbt-sonatype  | 334 | issue  | https://github.com/xerial/sbt-sonatype/issues/523 |
 | 47degrees/sbt-microsites  | 320 | ?  | |
 | sbt/sbt-dynver  | 300 | draft | https://github.com/sbt/sbt-dynver/pull/305 |
 | cb372/sbt-explicit-dependencies  | 287 | ?  | |
+| sbt/sbt-ci-release  | 283 | issue | https://github.com/sbt/sbt-ci-release/issues/314 |
 | albuch/sbt-dependency-check  | 266 | ?  | |
 | sbt/sbt-scalariform  | 258 | ?  | |
 | scalameta/sbt-native-image  | 252 | ?  | |
@@ -141,6 +142,7 @@ Here are non-exhaustive trees of plugin-to-plugin dependencies
 | sbt/sbt-js-engine  | 40 | ?  | |
 | vaslabs/sbt-kubeyml  | 38 | ?  | |
 | sbt/sbt-autoversion  | 37 | ?  | |
+| raboof/sbt-reproducible-builds | 36 | issue | https://github.com/raboof/sbt-reproducible-builds/issues/344 |
 | ThoughtWorksInc/sbt-scala-js-map  | 36 | ?  | |
 | joost-de-vries/sbt-typescript  | 35 | ?  | |
 | hnaderi/scala-k8s  | 34 | ?  | |
