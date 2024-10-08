@@ -116,6 +116,7 @@ Here are non-exhaustive trees of plugin-to-plugin dependencies
 | arktekk/sbt-aether-deploy  | 84 | ?  | |
 | orrsella/sbt-stats  | 80 | ?  | |
 | romanowski/hoarder  | 79 | ?  | |
+| dwijnand/sbt-project-graph | 78 | ?  | https://github.com/dwijnand/sbt-project-graph/issues/145 |
 | sbt/website  | 76 | ?  | |
 | tkawachi/sbt-lock  | 75 | ?  | |
 | sbt/sbt-aspectj  | 72 | ?  | |
