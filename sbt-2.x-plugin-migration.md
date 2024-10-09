@@ -44,6 +44,7 @@ Here are non-exhaustive trees of plugin-to-plugin dependencies
 | sbt/contraband  | 67 | `addSbtPlugin("org.scala-sbt" % "sbt-contraband" % "0.6.0")` |
 | xuwei-k/sbt-class-diagram  | 99 | `addSbtPlugin("com.github.xuwei-k" % "sbt-class-diagram" % "0.3.0")` |
 | sbt/sbt-nocomma  | 13 | `addSbtPlugin("com.eed3si9n" % "sbt-nocomma" % "0.1.2")` |
+| sbt/sbt-vimquit  | 5 | `addSbtPlugin("com.eed3si9n" % "sbt-vimquit" % "0.1.1")` |
 
 ## Remaining
 
