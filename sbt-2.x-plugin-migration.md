@@ -70,7 +70,7 @@ Here are non-exhaustive trees of plugin-to-plugin dependencies
 | xerial/sbt-pack  | 495 | ?  | |
 | typelevel/Laika  | 414 | ?  | |
 | typelevel/sbt-tpolecat  | 388 | draft | https://github.com/typelevel/sbt-tpolecat/pull/239 |
-| earldouglas/sbt-war  | 382 | ?  | |
+| earldouglas/sbt-war  | 382 | issue | https://github.com/earldouglas/sbt-war/issues/962 |
 | iheartradio/play-swagger  | 403 | ?  | |
 | sbt/sbt-web  | 368 | ?  | |
 | eed3si9n/scalaxb  | 335 | ?  | |
