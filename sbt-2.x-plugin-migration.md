@@ -133,7 +133,7 @@ Here are non-exhaustive trees of plugin-to-plugin dependencies
 | laughedelic/literator  | 58 | ?  | |
 | ihji/sbt-antlr4  | 57 | ?  | |
 | sbt/sbt-multi-jvm  | 56 | ?  | |
-| earldouglas/sbt-frege  | 53 | ?  | |
+| earldouglas/sbt-frege  | 53 | issue | https://github.com/earldouglas/sbt-frege/issues/133 |
 | sbt/sbt-osgi  | 47 | ?  | |
 | leobenkel/Soteria  | 47 | ?  | |
 | cuzfrog/sbt-tmpfs  | 46 | ?  | |
