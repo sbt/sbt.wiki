@@ -183,7 +183,7 @@ Here are non-exhaustive trees of plugin-to-plugin dependencies
 | xerial/sbt-jcheckstyle  | 6 | ?  | |
 | andriimartynov/sbt-terser  | 6 | ?  | |
 | hnaderi/sbt-k8s  | 6 | ?  | |
-| earldouglas/sbt-lit  | 5 | ?  | |
+| earldouglas/sbt-lit  | 5 | issue | https://github.com/earldouglas/sbt-lit/issues/104 |
 | delprks/sbt-trace  | 5 | ?  | |
 | melezov/sbt-sh  | 5 | ?  | |
 | kevin-lee/sbt-github-pages  | 5 | ?  | |
