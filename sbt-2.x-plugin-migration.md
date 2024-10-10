@@ -41,6 +41,7 @@ Here are non-exhaustive trees of plugin-to-plugin dependencies
 | sbt/sbt-assembly  | 1950 | `addSbtPlugin("com.eed3si9n" % "sbt-assembly" % "2.3.0")` |
 | playframework/twirl  | 547 | `addSbtPlugin("org.playframework.twirl" % "sbt-twirl" % "2.1.0-M2")` |
 | sbt/sbt-git  | 345 | `addSbtPlugin("com.github.sbt" % "sbt-git" % "2.1.0")` |
+| xerial/sbt-sonatype  | 334 | `addSbtPlugin("org.xerial.sbt" % "sbt-sonatype" % "3.12.0")` |
 | sbt/sbt-pgp  | 142 | `addSbtPlugin("com.github.sbt" % "sbt-pgp" % "2.3.0")`  |
 | sbt/contraband  | 67 | `addSbtPlugin("org.scala-sbt" % "sbt-contraband" % "0.6.0")` |
 | xuwei-k/sbt-class-diagram  | 99 | `addSbtPlugin("com.github.xuwei-k" % "sbt-class-diagram" % "0.3.0")` |
@@ -74,7 +75,6 @@ Here are non-exhaustive trees of plugin-to-plugin dependencies
 | iheartradio/play-swagger  | 403 | ?  | |
 | sbt/sbt-web  | 368 | ?  | |
 | eed3si9n/scalaxb  | 335 | ?  | |
-| xerial/sbt-sonatype  | 334 | issue  | https://github.com/xerial/sbt-sonatype/issues/523 |
 | 47degrees/sbt-microsites  | 320 | ?  | |
 | sbt/sbt-dynver  | 300 | draft | https://github.com/sbt/sbt-dynver/pull/305 |
 | cb372/sbt-explicit-dependencies  | 287 | ?  | |
