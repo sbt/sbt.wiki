@@ -78,7 +78,7 @@ Here are non-exhaustive trees of plugin-to-plugin dependencies
 | eed3si9n/scalaxb  | 335 | ?  | |
 | 47degrees/sbt-microsites  | 320 | ?  | |
 | cb372/sbt-explicit-dependencies  | 287 | ?  | |
-| sbt/sbt-ci-release  | 283 | issue | https://github.com/sbt/sbt-ci-release/issues/314 |
+| sbt/sbt-ci-release  | 283 | draft | https://github.com/sbt/sbt-ci-release/pull/321 |
 | albuch/sbt-dependency-check  | 266 | ?  | |
 | sbt/sbt-scalariform  | 258 | ?  | |
 | scalameta/sbt-native-image  | 252 | ?  | |
