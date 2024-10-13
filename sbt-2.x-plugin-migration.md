@@ -3,37 +3,6 @@
 While sbt 2.x is in its beta (`2.0.0-Mx`), which we hope to release at some regular cadence, we do not promise to keep the compatibility.
 In other words, until the final 2.0.0 comes out, we'd be regularly burning down the 2.x plugin ecosystem.
 
-### Sources:
-- https://gist.github.com/eed3si9n/ea4ceef0c5e5c07d6e62c87bea029f88
-- [sbt 1.x plugins on Scaladex](https://index.scala-lang.org/search?platforms=sbt1.0)
-- See also <https://www.scala-sbt.org/2.x/docs/en/changes/migrating-from-sbt-1.x.html>
-
-### dependency trees
-
-Here are non-exhaustive trees of plugin-to-plugin dependencies
-
-```
-+-org.playframework:sbt-plugin:3.0.5
-  +-com.github.sbt:sbt-js-engine:1.3.9
-  | +-com.github.sbt:sbt-web:1.5.8
-  +-com.github.sbt:sbt-native-packager:1.10.0
-  +-com.github.sbt:sbt-web:1.5.8
-  +-org.playframework.twirl:sbt-twirl:2.0.7
-  +-org.playframework:sbt-routes-compiler_2.12:3.0.5 [S]
-
-+-com.github.sbt:sbt-ci-release:1.5.10
-  +-com.dwijnand:sbt-dynver:4.1.1
-  +-com.github.sbt:sbt-pgp:2.1.2
-  +-com.typesafe.sbt:sbt-git:1.0.2
-  +-org.xerial.sbt:sbt-sonatype:3.9.10
-
-+-com.typesafe.sbt:sbt-ghpages:0.6.3
-  +-com.typesafe.sbt:sbt-git:1.0.2
-  +-com.typesafe.sbt:sbt-site:1.3.2
-    +-com.lightbend.paradox:sbt-paradox:0.3.2
-      +-com.typesafe.sbt:sbt-web:1.4.2
-```
-
 ## sbt 2.0.0-M2
 
 | GitHub Page                                                                                                             |Stars | Details      |
@@ -43,6 +12,7 @@ Here are non-exhaustive trees of plugin-to-plugin dependencies
 | sbt/sbt-git  | 345 | `addSbtPlugin("com.github.sbt" % "sbt-git" % "2.1.0")` |
 | xerial/sbt-sonatype  | 334 | `addSbtPlugin("org.xerial.sbt" % "sbt-sonatype" % "3.12.0")` |
 | sbt/sbt-dynver  | 300 | `addSbtPlugin("com.github.sbt" % "sbt-dynver" % "5.1.0")` |
+| sbt/sbt-ci-release  | 283 | `addSbtPlugin("com.github.sbt" % "sbt-ci-release" % "1.8.0")` |
 | sbt/sbt-pgp  | 142 | `addSbtPlugin("com.github.sbt" % "sbt-pgp" % "2.3.0")`  |
 | sbt/contraband  | 67 | `addSbtPlugin("org.scala-sbt" % "sbt-contraband" % "0.6.0")` |
 | xuwei-k/sbt-class-diagram  | 99 | `addSbtPlugin("com.github.xuwei-k" % "sbt-class-diagram" % "0.3.0")` |
@@ -78,7 +48,6 @@ Here are non-exhaustive trees of plugin-to-plugin dependencies
 | eed3si9n/scalaxb  | 335 | ?  | |
 | 47degrees/sbt-microsites  | 320 | ?  | |
 | cb372/sbt-explicit-dependencies  | 287 | ?  | |
-| sbt/sbt-ci-release  | 283 | draft | https://github.com/sbt/sbt-ci-release/pull/321 |
 | albuch/sbt-dependency-check  | 266 | ?  | |
 | sbt/sbt-scalariform  | 258 | ?  | |
 | scalameta/sbt-native-image  | 252 | ?  | |
@@ -203,3 +172,35 @@ Here are non-exhaustive trees of plugin-to-plugin dependencies
 | LeonhardtDavid/migrations  | 0 | ?  | |
 | Tirithel/sbt-kind  | 0 | ?  | |
 | riot-framework/sbt-riotctl  | 0 | ?  | |
+
+
+### Sources:
+- https://gist.github.com/eed3si9n/ea4ceef0c5e5c07d6e62c87bea029f88
+- [sbt 1.x plugins on Scaladex](https://index.scala-lang.org/search?platforms=sbt1.0)
+- See also <https://www.scala-sbt.org/2.x/docs/en/changes/migrating-from-sbt-1.x.html>
+
+### dependency trees
+
+Here are non-exhaustive trees of plugin-to-plugin dependencies
+
+```
++-org.playframework:sbt-plugin:3.0.5
+  +-com.github.sbt:sbt-js-engine:1.3.9
+  | +-com.github.sbt:sbt-web:1.5.8
+  +-com.github.sbt:sbt-native-packager:1.10.0
+  +-com.github.sbt:sbt-web:1.5.8
+  +-org.playframework.twirl:sbt-twirl:2.0.7
+  +-org.playframework:sbt-routes-compiler_2.12:3.0.5 [S]
+
++-com.github.sbt:sbt-ci-release:1.5.10
+  +-com.dwijnand:sbt-dynver:4.1.1
+  +-com.github.sbt:sbt-pgp:2.1.2
+  +-com.typesafe.sbt:sbt-git:1.0.2
+  +-org.xerial.sbt:sbt-sonatype:3.9.10
+
++-com.typesafe.sbt:sbt-ghpages:0.6.3
+  +-com.typesafe.sbt:sbt-git:1.0.2
+  +-com.typesafe.sbt:sbt-site:1.3.2
+    +-com.lightbend.paradox:sbt-paradox:0.3.2
+      +-com.typesafe.sbt:sbt-web:1.4.2
+```
