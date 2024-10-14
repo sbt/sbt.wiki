@@ -81,7 +81,7 @@ In other words, until the final 2.0.0 comes out, we'd be regularly burning down 
 | sbt/sbt-proguard  | 98 | ?  | |
 | sbt/sbt-ghpages  | 91 | ?  | |
 | ThoughtWorksInc/sbt-api-mappings  | 90 | ?  | |
-| sbt/sbt-license-report  | 88 | ?  | |
+| sbt/sbt-license-report  | 88 | ?  | https://github.com/sbt/sbt-license-report/pull/136 |
 | ktoso/sbt-jol  | 87 | ?  | |
 | sbt/sbt-appengine  | 84 | ?  | archived repo |
 | arktekk/sbt-aether-deploy  | 84 | ?  | |
