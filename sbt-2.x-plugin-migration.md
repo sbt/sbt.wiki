@@ -137,7 +137,7 @@ In other words, until the final 2.0.0 comes out, we'd be regularly burning down 
 | jeffreyolchovy/sbt-check  | 19 | ?  | |
 | xuwei-k/sbt-jshell  | 14 | ?  | |
 | johanandren/sbt-taglist  | 13 | ?  | |
-| sbt/sbt-houserules  | 12 | ?  | |
+| sbt/sbt-houserules  | 12 | ?  | archived repository |
 | scalaprops/sbt-scalaprops  | 12 | ?  | |
 | isomarcte/sbt-version-scheme-enforcer  | 11 | ?  | |
 | yurique/embedded-files  | 10 | ?  | |
