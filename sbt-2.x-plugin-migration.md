@@ -34,7 +34,7 @@ In other words, until the final 2.0.0 comes out, we'd be regularly burning down 
 | spray/sbt-revolver  | 847 | ?  | |
 | sbt/sbt-jmh  | 790 | ?  | |
 | rtimush/sbt-updates  | 759 | ?  | |
-| marcuslonnberg/sbt-docker  | 733 | ?  | |
+| marcus-drake/sbt-docker  | 733 | ?  | |
 | sbt/sbt-eclipse  | 717 | ?  | |
 | scoverage/sbt-scoverage  | 649 | ?  | |
 | sbt/sbt-release  | 643 | ?  | |
