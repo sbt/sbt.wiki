@@ -89,7 +89,7 @@ In other words, until the final 2.0.0 comes out, we'd be regularly burning down 
 | romanowski/hoarder  | 79 | ?  | |
 | dwijnand/sbt-project-graph | 78 | ?  | https://github.com/dwijnand/sbt-project-graph/issues/145 |
 | sbt/website  | 76 | ?  | |
-| tkawachi/sbt-lock  | 75 | ?  | |
+| tkawachi/sbt-lock  | 75 | ?  | archived repository |
 | sbt/sbt-aspectj  | 72 | ?  | |
 | JetBrains/sbt-structure  | 72 | ?  | |
 | localytics/sbt-dynamodb  | 70 | ?  | |
