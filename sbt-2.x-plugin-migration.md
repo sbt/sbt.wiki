@@ -30,7 +30,7 @@ In other words, until the final 2.0.0 comes out, we'd be regularly burning down 
 | scala-js/scala-js  | 4569 | branch | https://github.com/sbt/sbt/issues/7698#issuecomment-2374439991 |
 | scala-native/scala-native  | 4477 | ?  | |
 | scalameta/metals  | 2081 | ?  | |
-| sbt/sbt-native-packager  | 1595 | ?  | |
+| sbt/sbt-native-packager  | 1595 | ?  | https://github.com/sbt/sbt-native-packager/issues/1638 |
 | softwaremill/tapir | 1354 | ?  | |
 | scalikejdbc/scalikejdbc  | 1261 | merged | https://github.com/scalikejdbc/scalikejdbc/pull/2328 |
 | wartremover/wartremover  | 1079 | issue | https://github.com/wartremover/wartremover/issues/1113 |
