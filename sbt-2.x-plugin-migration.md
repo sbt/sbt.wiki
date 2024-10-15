@@ -48,7 +48,7 @@ In other words, until the final 2.0.0 comes out, we'd be regularly burning down 
 | earldouglas/sbt-war  | 382 | issue | https://github.com/earldouglas/sbt-war/issues/962 |
 | iheartradio/play-swagger  | 403 | ?  | |
 | sbt/sbt-web  | 368 | ?  | |
-| eed3si9n/scalaxb  | 335 | ?  | |
+| eed3si9n/scalaxb  | 335 | ?  | https://github.com/eed3si9n/scalaxb/issues/670 |
 | 47degrees/sbt-microsites  | 320 | ?  | |
 | cb372/sbt-explicit-dependencies  | 287 | ?  | |
 | albuch/sbt-dependency-check  | 266 | ?  | |
