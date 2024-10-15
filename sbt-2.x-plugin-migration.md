@@ -19,6 +19,7 @@ In other words, until the final 2.0.0 comes out, we'd be regularly burning down 
 | sbt/contraband  | 67 | `addSbtPlugin("org.scala-sbt" % "sbt-contraband" % "0.6.0")` |
 | xuwei-k/sbt-class-diagram  | 99 | `addSbtPlugin("com.github.xuwei-k" % "sbt-class-diagram" % "0.3.0")` |
 | sbt/sbt-nocomma  | 13 | `addSbtPlugin("com.eed3si9n" % "sbt-nocomma" % "0.1.2")` |
+| scalaprops/sbt-scalaprops  | 12 | `addSbtPlugin("com.github.scalaprops" % "sbt-scalaprops" % "0.5.1")` |
 | sbt/sbt-vimquit  | 5 | `addSbtPlugin("com.eed3si9n" % "sbt-vimquit" % "0.1.1")` |
 
 ## Remaining
@@ -140,7 +141,6 @@ In other words, until the final 2.0.0 comes out, we'd be regularly burning down 
 | xuwei-k/sbt-jshell  | 14 | ?  | |
 | johanandren/sbt-taglist  | 13 | ?  | |
 | sbt/sbt-houserules  | 12 | ?  | archived repository |
-| scalaprops/sbt-scalaprops  | 12 | ?  | |
 | isomarcte/sbt-version-scheme-enforcer  | 11 | ?  | |
 | yurique/embedded-files  | 10 | ?  | |
 | ant8e/sbt-i18n  | 10 | ?  | |
