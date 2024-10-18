@@ -138,7 +138,7 @@ In other words, until the final 2.0.0 comes out, we'd be regularly burning down 
 | sake92/sbt-hepek  | 21 | ?  | |
 | sbt/sbt-jcstress  | 19 | ?  | |
 | jeffreyolchovy/sbt-check  | 19 | ?  | |
-| xuwei-k/sbt-jshell  | 14 | ?  | |
+| xuwei-k/sbt-jshell  | 14 | ?  | https://github.com/xuwei-k/sbt-jshell/pull/196 |
 | johanandren/sbt-taglist  | 13 | ?  | |
 | sbt/sbt-houserules  | 12 | ?  | archived repository |
 | isomarcte/sbt-version-scheme-enforcer  | 11 | ?  | |
