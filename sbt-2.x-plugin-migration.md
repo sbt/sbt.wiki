@@ -59,7 +59,7 @@ In other words, until the final 2.0.0 comes out, we'd be regularly burning down 
 | sbt/sbt-fresh  | 233 | ?  | |
 | Duhemm/sbt-errors-summary  | 201 | ?  | |
 | stryker-mutator/stryker4s  | 199 | ?  | |
-| sbt/sbt-github-actions  | 194 | ?  | |
+| sbt/sbt-github-actions  | 194 | ?  | https://github.com/sbt/sbt-github-actions/issues/191 |
 | vmunier/sbt-web-scalajs  | 194 | ?  | |
 | sbt/sbt-header  | 187 | ?  | |
 | tkawachi/sbt-doctest  | 182 | ?  | |
