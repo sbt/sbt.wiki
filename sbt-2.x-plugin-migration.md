@@ -82,6 +82,7 @@ In other words, until the final 2.0.0 comes out, we'd be regularly burning down 
 | agemooij/sbt-prompt  | 109 | ?  | |
 | gatling/gatling-sbt-plugin  | 108 | ?  | |
 | sbt/sbt-proguard  | 98 | ?  | |
+| scalacenter/sbt-scalafix | 91 | ? | https://github.com/scalacenter/sbt-scalafix/pull/440 |
 | sbt/sbt-ghpages  | 91 | ?  | |
 | ThoughtWorksInc/sbt-api-mappings  | 90 | ?  | |
 | sbt/sbt-license-report  | 88 | ?  | https://github.com/sbt/sbt-license-report/pull/136 |
