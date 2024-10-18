@@ -58,7 +58,7 @@ In other words, until the final 2.0.0 comes out, we'd be regularly burning down 
 | portable-scala/sbt-crossproject  | 236 | ?  | |
 | sbt/sbt-fresh  | 233 | ?  | |
 | Duhemm/sbt-errors-summary  | 201 | ?  | |
-| scalameta/sbt-scalafmt | 199 | ?  | |
+| scalameta/sbt-scalafmt | 199 | ?  | https://github.com/scalameta/sbt-scalafmt/pull/332 |
 | stryker-mutator/stryker4s  | 199 | ?  | |
 | sbt/sbt-github-actions  | 194 | ?  | https://github.com/sbt/sbt-github-actions/issues/191 |
 | vmunier/sbt-web-scalajs  | 194 | ?  | |
