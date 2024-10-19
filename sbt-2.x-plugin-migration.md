@@ -36,7 +36,7 @@ In other words, until the final 2.0.0 comes out, we'd be regularly burning down 
 | wartremover/wartremover  | 1079 | issue | https://github.com/wartremover/wartremover/issues/1113 |
 | spray/sbt-revolver  | 847 | ?  | |
 | sbt/sbt-jmh  | 790 | ?  | |
-| rtimush/sbt-updates  | 759 | ?  | |
+| rtimush/sbt-updates  | 759 | ?  | https://github.com/rtimush/sbt-updates/pull/407 |
 | marcus-drake/sbt-docker  | 733 | ?  | |
 | sbt/sbt-eclipse  | 717 | ?  | |
 | scoverage/sbt-scoverage  | 649 | ?  | |
