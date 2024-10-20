@@ -39,7 +39,7 @@ In other words, until the final 2.0.0 comes out, we'd be regularly burning down 
 | rtimush/sbt-updates  | 759 | ?  | https://github.com/rtimush/sbt-updates/pull/407 |
 | marcus-drake/sbt-docker  | 733 | ?  | |
 | sbt/sbt-eclipse  | 717 | ?  | |
-| scoverage/sbt-scoverage  | 649 | ?  | |
+| scoverage/sbt-scoverage  | 649 | ?  | https://github.com/scoverage/sbt-scoverage/pull/569 |
 | sbt/sbt-release  | 643 | ?  | |
 | sbt/sbt-buildinfo  | 552 | draft | https://github.com/sbt/sbt-buildinfo/pull/207 |
 | xerial/sbt-pack  | 495 | draft | https://github.com/xerial/sbt-pack/pull/534 |
