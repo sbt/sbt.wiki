@@ -136,7 +136,7 @@ In other words, until the final 2.0.0 comes out, we'd be regularly burning down 
 | lightbend/sbt-google-cloud-storage  | 23 | ?  | |
 | sbt/sbt-duplicates-finder  | 23 | ?  | |
 | laughedelic/sbt-publish-more  | 23 | ?  | |
-| Tapad/sbt-marathon  | 22 | ?  | |
+| Tapad/sbt-marathon  | 22 | ?  | archived repository |
 | sake92/sbt-hepek  | 21 | ?  | |
 | sbt/sbt-jcstress  | 19 | ?  | |
 | jeffreyolchovy/sbt-check  | 19 | ?  | |
