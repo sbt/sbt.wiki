@@ -75,6 +75,7 @@ In other words, until the final 2.0.0 comes out, we'd be regularly burning down 
 | scapegoat-scala/sbt-scapegoat  | 138 | ?  | |
 | orrsella/sbt-sublime  | 137 | ?  | |
 | sbt/sbt-groll  | 133 | ?  | |
+| flyway/flyway-sbt | 127 | ? | |
 | sbt/sbt-jni  | 125 | ?  | |
 | sbt/sbt-unidoc  | 124 | ?  | |
 | sbt/sbt-jacoco  | 123 | ?  | |
