@@ -116,7 +116,7 @@ In other words, until the final 2.0.0 comes out, we'd be regularly burning down 
 | dwijnand/sbt-travisci  | 45 | ?  | |
 | sbt/sbt-less  | 43 | ?  | |
 | ohnosequences/sbt-github-release  | 43 | ?  | |
-| sbt/sbt-js-engine  | 40 | ?  | |
+| sbt/sbt-js-engine  | 40 | ?  | https://github.com/sbt/sbt-js-engine/pull/140 |
 | vaslabs/sbt-kubeyml  | 38 | ?  | |
 | sbt/sbt-autoversion  | 37 | ?  | |
 | raboof/sbt-reproducible-builds | 36 | issue | https://github.com/raboof/sbt-reproducible-builds/issues/344 |
