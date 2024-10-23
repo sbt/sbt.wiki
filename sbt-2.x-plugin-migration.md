@@ -10,6 +10,7 @@ In other words, until the final 2.0.0 comes out, we'd be regularly burning down 
 | GitHub Page                                                                                                             |Stars | Details      |
 |-------------------------------------------------------------------------------------------------------------------------|-----:| -----------:|
 | sbt/sbt-assembly  | 1950 | `addSbtPlugin("com.eed3si9n" % "sbt-assembly" % "2.3.0")` |
+| wartremover/wartremover | 1079 | `addSbtPlugin("org.wartremover" % "sbt-wartremover" % "3.2.3")` |
 | playframework/twirl  | 547 | `addSbtPlugin("org.playframework.twirl" % "sbt-twirl" % "2.1.0-M2")` |
 | sbt/sbt-git  | 345 | `addSbtPlugin("com.github.sbt" % "sbt-git" % "2.1.0")` |
 | xerial/sbt-sonatype  | 334 | `addSbtPlugin("org.xerial.sbt" % "sbt-sonatype" % "3.12.0")` |
@@ -34,7 +35,6 @@ In other words, until the final 2.0.0 comes out, we'd be regularly burning down 
 | sbt/sbt-native-packager  | 1595 | ?  | https://github.com/sbt/sbt-native-packager/issues/1638 |
 | softwaremill/tapir | 1354 | ?  | |
 | scalikejdbc/scalikejdbc  | 1261 | merged | https://github.com/scalikejdbc/scalikejdbc/pull/2328 |
-| wartremover/wartremover  | 1079 | issue | https://github.com/wartremover/wartremover/issues/1113 |
 | spray/sbt-revolver  | 847 | ?  | |
 | sbt/sbt-jmh  | 790 | ?  | |
 | rtimush/sbt-updates  | 759 | ?  | https://github.com/rtimush/sbt-updates/pull/407 |
