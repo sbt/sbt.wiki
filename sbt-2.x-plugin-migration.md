@@ -124,6 +124,7 @@ In other words, until the final 2.0.0 comes out, we'd be regularly burning down 
 | joost-de-vries/sbt-typescript  | 35 | ?  | |
 | hnaderi/scala-k8s  | 34 | ?  | |
 | swachter/scala-ts  | 33 | ?  | |
+| sbt/sbt-avro  | 33 | ?  | https://github.com/sbt/sbt-avro/pull/206 |
 | sbt/sbt-digest  | 32 | ?  | |
 | ThoughtWorksInc/sbt-example  | 32 | ?  | |
 | scalatra/sbt-scalatra  | 30 | ?  | |
