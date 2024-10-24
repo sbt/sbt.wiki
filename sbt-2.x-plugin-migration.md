@@ -121,6 +121,7 @@ In other words, until the final 2.0.0 comes out, we'd be regularly burning down 
 | sbt/sbt-autoversion  | 37 | ?  | |
 | raboof/sbt-reproducible-builds | 36 | issue | https://github.com/raboof/sbt-reproducible-builds/issues/344 |
 | ThoughtWorksInc/sbt-scala-js-map  | 36 | ?  | |
+| wartremover/wartremover-contrib | 35 | ?  | https://github.com/wartremover/wartremover-contrib/pull/549 |
 | joost-de-vries/sbt-typescript  | 35 | ?  | |
 | hnaderi/scala-k8s  | 34 | ?  | |
 | swachter/scala-ts  | 33 | ?  | |
