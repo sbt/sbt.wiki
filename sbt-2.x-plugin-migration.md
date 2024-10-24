@@ -65,7 +65,7 @@ In other words, until the final 2.0.0 comes out, we'd be regularly burning down 
 | sbt/sbt-github-actions  | 194 | ?  | https://github.com/sbt/sbt-github-actions/issues/191 |
 | vmunier/sbt-web-scalajs  | 194 | ?  | |
 | sbt/sbt-header  | 187 | ?  | |
-| tkawachi/sbt-doctest  | 182 | ?  | |
+| sbt-doctest/sbt-doctest  | 182 | ?  | https://github.com/sbt-doctest/sbt-doctest/pull/511 |
 | Tapad/sbt-docker-compose  | 178 | ?  | archived repository |
 | sbt/sbt-site  | 174 | ?  | |
 | sbt/sbt-protobuf  | 173 | ?  | |
