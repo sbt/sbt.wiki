@@ -5,7 +5,7 @@ In other words, until the final 2.0.0 comes out, we'd be regularly burning down 
 
 ## sbt 2.0.0-M2
 
-<https://central.sonatype.com/artifact/org.scala-sbt/sbt/2.0.0-M2/dependents>
+Scaladex: <https://index.scala-lang.org/search?platform=sbt2.0.0-M2&q=*>
 
 | GitHub Page                                                                                                             |Stars | Details      |
 |-------------------------------------------------------------------------------------------------------------------------|-----:| -----------:|
