@@ -5,7 +5,6 @@
 * [sbt/sbt][]  [![sbt-prs-b][]][sbt-prs]
 * [sbt/zinc][] [![zinc-prs-b][]][zinc-prs]
 * [sbt/lm][]   [![lm-prs-b][]][lm-prs]
-* [sbt/util][] [![util-prs-b][]][util-prs]
 * [sbt/io][]   [![io-prs-b][]][io-prs]
 
 [sbt/sbt]: https://github.com/sbt/sbt
@@ -19,10 +18,6 @@
 [sbt/lm]: https://github.com/sbt/librarymanagement
 [lm-prs]: https://github.com/sbt/librarymanagement/pulls?q=is:open
 [lm-prs-b]: https://img.shields.io/github/issues-pr/sbt/librarymanagement.svg
-
-[sbt/util]: https://github.com/sbt/util
-[util-prs]: https://github.com/sbt/util/pulls?q=is:open
-[util-prs-b]: https://img.shields.io/github/issues-pr/sbt/util.svg
 
 [sbt/io]: https://github.com/sbt/io
 [io-prs]: https://github.com/sbt/io/pulls?q=is:open
