@@ -25,6 +25,8 @@ Scaladex: <https://index.scala-lang.org/search?platform=sbt2.0.0-M2&q=*>
 | sbt-dao-generator/sbt-dao-generator | 13 | `addSbtPlugin("io.github.sbt-dao-generator" % "sbt-dao-generator" % "1.4.0")` |
 | scalaprops/sbt-scalaprops  | 12 | `addSbtPlugin("com.github.scalaprops" % "sbt-scalaprops" % "0.5.1")` |
 | sbt/sbt-vimquit  | 5 | `addSbtPlugin("com.eed3si9n" % "sbt-vimquit" % "0.1.1")` |
+| philippus/sbt-dotenv | 174 | `addSbtPlugin("nl.gn0s1s" % "sbt-dotenv" % "3.1.0")` |
+| philippus/sbt-jackson-version-check | 3 | `addSbtPlugin("nl.gn0s1s" % "sbt-jackson-version-check" % "0.0.2")` |
 
 ## Remaining
 
