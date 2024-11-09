@@ -17,6 +17,7 @@ Scaladex: <https://index.scala-lang.org/search?platform=sbt2.0.0-M2&q=*>
 | xerial/sbt-sonatype  | 334 | `addSbtPlugin("org.xerial.sbt" % "sbt-sonatype" % "3.12.0")` |
 | sbt/sbt-dynver  | 300 | `addSbtPlugin("com.github.sbt" % "sbt-dynver" % "5.1.0")` |
 | sbt/sbt-ci-release  | 283 | `addSbtPlugin("com.github.sbt" % "sbt-ci-release" % "1.9.0")` |
+| philippus/sbt-dotenv | 174 | `addSbtPlugin("nl.gn0s1s" % "sbt-dotenv" % "3.1.0")` |
 | sbt/sbt-pgp  | 142 | `addSbtPlugin("com.github.sbt" % "sbt-pgp" % "2.3.0")`  |
 | sbt/flyway-sbt  | 126 | `addSbtPlugin("com.github.sbt" % "flyway-sbt" % "9.22.0")`  |
 | sbt/sbt-license-report  | 88 | `addSbtPlugin("com.github.sbt" % "sbt-license-report" % "1.7.0")` |
@@ -26,7 +27,6 @@ Scaladex: <https://index.scala-lang.org/search?platform=sbt2.0.0-M2&q=*>
 | sbt-dao-generator/sbt-dao-generator | 13 | `addSbtPlugin("io.github.sbt-dao-generator" % "sbt-dao-generator" % "1.4.0")` |
 | scalaprops/sbt-scalaprops  | 12 | `addSbtPlugin("com.github.scalaprops" % "sbt-scalaprops" % "0.5.1")` |
 | sbt/sbt-vimquit  | 5 | `addSbtPlugin("com.eed3si9n" % "sbt-vimquit" % "0.1.1")` |
-| philippus/sbt-dotenv | 174 | `addSbtPlugin("nl.gn0s1s" % "sbt-dotenv" % "3.1.0")` |
 | philippus/sbt-jackson-version-check | 3 | `addSbtPlugin("nl.gn0s1s" % "sbt-jackson-version-check" % "0.0.2")` |
 
 ## Remaining
