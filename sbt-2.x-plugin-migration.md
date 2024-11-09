@@ -18,6 +18,7 @@ Scaladex: <https://index.scala-lang.org/search?platform=sbt2.0.0-M2&q=*>
 | sbt/sbt-dynver  | 300 | `addSbtPlugin("com.github.sbt" % "sbt-dynver" % "5.1.0")` |
 | sbt/sbt-ci-release  | 283 | `addSbtPlugin("com.github.sbt" % "sbt-ci-release" % "1.9.0")` |
 | sbt/sbt-pgp  | 142 | `addSbtPlugin("com.github.sbt" % "sbt-pgp" % "2.3.0")`  |
+| sbt/flyway-sbt  | 126 | `addSbtPlugin("com.github.sbt" % "flyway-sbt" % "9.22.0")`  |
 | sbt/sbt-license-report  | 88 | `addSbtPlugin("com.github.sbt" % "sbt-license-report" % "1.7.0")` |
 | sbt/contraband  | 67 | `addSbtPlugin("org.scala-sbt" % "sbt-contraband" % "0.6.0")` |
 | xuwei-k/sbt-class-diagram  | 99 | `addSbtPlugin("com.github.xuwei-k" % "sbt-class-diagram" % "0.3.0")` |
@@ -78,7 +79,6 @@ Scaladex: <https://index.scala-lang.org/search?platform=sbt2.0.0-M2&q=*>
 | scapegoat-scala/sbt-scapegoat  | 138 | ?  | |
 | orrsella/sbt-sublime  | 137 | ?  | |
 | sbt/sbt-groll  | 133 | ?  | |
-| flyway/flyway-sbt | 127 | ? | |
 | sbt/sbt-jni  | 125 | ?  | |
 | sbt/sbt-unidoc  | 124 | ?  | |
 | sbt/sbt-jacoco  | 123 | ?  | |
