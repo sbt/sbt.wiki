@@ -124,7 +124,7 @@ Scaladex: <https://index.scala-lang.org/search?platform=sbt2.0.0-M2&q=*>
 | raboof/sbt-reproducible-builds | 36 | issue | https://github.com/raboof/sbt-reproducible-builds/issues/344 |
 | ThoughtWorksInc/sbt-scala-js-map  | 36 | ?  | |
 | wartremover/wartremover-contrib | 35 | ?  | https://github.com/wartremover/wartremover-contrib/pull/549 |
-| joost-de-vries/sbt-typescript  | 35 | ?  | |
+| joost-de-vries/sbt-typescript  | 35 | ?  | archived repository |
 | hnaderi/scala-k8s  | 34 | ?  | |
 | swachter/scala-ts  | 33 | ?  | |
 | sbt/sbt-avro  | 33 | ?  | https://github.com/sbt/sbt-avro/pull/206 |
