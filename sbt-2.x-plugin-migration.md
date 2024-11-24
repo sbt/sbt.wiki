@@ -28,6 +28,7 @@ Scaladex: <https://index.scala-lang.org/search?platform=sbt2.0.0-M2&q=*>
 | scalaprops/sbt-scalaprops  | 12 | `addSbtPlugin("com.github.scalaprops" % "sbt-scalaprops" % "0.5.1")` |
 | sbt/sbt-vimquit  | 5 | `addSbtPlugin("com.eed3si9n" % "sbt-vimquit" % "0.1.1")` |
 | philippus/sbt-jackson-version-check | 3 | `addSbtPlugin("nl.gn0s1s" % "sbt-jackson-version-check" % "0.0.2")` |
+| philippus/sbt-pekko-version-check | 3 | `addSbtPlugin("nl.gn0s1s" % "sbt-pekko-version-check" % "0.0.7")` |
 
 ## Remaining
 
