@@ -65,7 +65,7 @@ Scaladex: <https://index.scala-lang.org/search?platform=sbt2.0.0-M2&q=*>
 | sbt/sbt-fresh  | 233 | ?  | |
 | Duhemm/sbt-errors-summary  | 201 | ?  | |
 | scalameta/sbt-scalafmt | 199 | ?  | https://github.com/scalameta/sbt-scalafmt/pull/332 |
-| stryker-mutator/stryker4s  | 199 | ?  | |
+| stryker-mutator/stryker4s  | 199 | draft | https://github.com/stryker-mutator/stryker4s/pull/1655 |
 | sbt/sbt-github-actions  | 194 | ?  | https://github.com/sbt/sbt-github-actions/issues/191 |
 | vmunier/sbt-web-scalajs  | 194 | ?  | |
 | sbt/sbt-header  | 187 | ?  | |
