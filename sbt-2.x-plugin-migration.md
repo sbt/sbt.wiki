@@ -3,6 +3,14 @@
 While sbt 2.x is in its beta (`2.0.0-Mx`), which we hope to release at some regular cadence, we do not promise to keep the compatibility.
 In other words, until the final 2.0.0 comes out, we'd be regularly burning down the 2.x plugin ecosystem.
 
+## sbt 2.0.0-M3
+
+Scaladex: <https://index.scala-lang.org/search?platform=sbt2.0.0-M3&q=*>
+
+| GitHub Page                                                                                                             |Stars | Details      |
+|-------------------------------------------------------------------------------------------------------------------------|-----:| -----------:|
+
+
 ## sbt 2.0.0-M2
 
 Scaladex: <https://index.scala-lang.org/search?platform=sbt2.0.0-M2&q=*>
