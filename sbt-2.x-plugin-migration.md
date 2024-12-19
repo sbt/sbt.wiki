@@ -158,6 +158,7 @@ Scaladex: <https://index.scala-lang.org/search?platform=sbt2.0.0-M2&q=*>
 | xuwei-k/sbt-jshell  | 14 | ?  | https://github.com/xuwei-k/sbt-jshell/pull/196 |
 | johanandren/sbt-taglist  | 13 | ?  | |
 | sbt/sbt-houserules  | 12 | ?  | archived repository |
+| platypii/sbt-typescript | 11 | ?  | |
 | isomarcte/sbt-version-scheme-enforcer  | 11 | ?  | |
 | yurique/embedded-files  | 10 | ?  | |
 | ant8e/sbt-i18n  | 10 | ?  | |
