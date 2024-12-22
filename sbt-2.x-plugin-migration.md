@@ -11,6 +11,7 @@ Scaladex: <https://index.scala-lang.org/search?platform=sbt2.0.0-M3&q=*>
 |-------------------------------------------------------------------------------------------------------------------------|-----:| -----------:|
 | wartremover/wartremover | 1079 | `addSbtPlugin("org.wartremover" % "sbt-wartremover" % "3.2.5")` |
 | sbt/sbt-git  | 345 | `addSbtPlugin("com.github.sbt" % "sbt-git" % "2.1.0")` |
+| sbt-doctest/sbt-doctest | 183 | `addSbtPlugin("io.github.sbt-doctest" % "sbt-doctest" % "0.11.1")` |
 | sbt/sbt-pgp  | 142 | `addSbtPlugin("com.github.sbt" % "sbt-pgp" % "2.3.1")`  |
 
 ## sbt 2.0.0-M2
