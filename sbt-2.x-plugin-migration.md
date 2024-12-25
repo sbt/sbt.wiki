@@ -9,6 +9,7 @@ Scaladex: <https://index.scala-lang.org/search?platform=sbt2.0.0-M3&q=*>
 
 | GitHub Page                                                                                                             |Stars | Details      |
 |-------------------------------------------------------------------------------------------------------------------------|-----:| -----------:|
+| sbt/sbt-assembly  | 1950 | `addSbtPlugin("com.eed3si9n" % "sbt-assembly" % "2.3.0")` |
 | wartremover/wartremover | 1079 | `addSbtPlugin("org.wartremover" % "sbt-wartremover" % "3.2.5")` |
 | sbt/sbt-git  | 345 | `addSbtPlugin("com.github.sbt" % "sbt-git" % "2.1.0")` |
 | sbt-doctest/sbt-doctest | 183 | `addSbtPlugin("io.github.sbt-doctest" % "sbt-doctest" % "0.11.1")` |
