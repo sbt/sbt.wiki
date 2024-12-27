@@ -192,7 +192,6 @@ In other words, until the final 2.0.0 comes out, we'd be regularly burning down 
 | https://github.com/Tirithel/sbt-kind                           |     0 |                                                                                      |                                                                                     |                                                                                                                                 |
 | https://github.com/riot-framework/sbt-riotctl                  |     0 |                                                                                      |                                                                                     |                                                                                                                                 |
 
-BP: https://eed3si9n.com/back-publishing-actually/
 
 ### Sources:
 
