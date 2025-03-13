@@ -8,21 +8,8 @@ In other words, until the final 2.0.0 comes out, we'd be regularly burning down 
 
 * Release Notes: <https://eed3si9n.com/sbt-2.0.0-M4>
 * Back publising: <https://eed3si9n.com/back-publishing-actually>
-* Scaladex: <https://index.scala-lang.org/search?platform=sbt2.0.0-M4&q=*>
-* Maven Central: <https://central.sonatype.com/search?q=sbt2.0.0-M4>
-
-## sbt 2.0.0-M3
-
-* Release Notes: <https://eed3si9n.com/sbt-2.0.0-M3>
-* Back publising: <https://eed3si9n.com/back-publishing-actually>
-* Scaladex: <https://index.scala-lang.org/search?platform=sbt2.0.0-M3&q=*>
-* Maven Central: <https://central.sonatype.com/search?q=sbt2.0.0-M3>
-
-## sbt 2.0.0-M2
-
-* Release Notes: <https://eed3si9n.com/sbt-2.0.0-beta>
-* Scaladex: <https://index.scala-lang.org/search?platform=sbt2.0.0-M2&q=*>
-* Maven Central: <https://central.sonatype.com/search?q=sbt2.0.0-M2>
+* Maven Central: <https://central.sonatype.com/search?q=sbt2.0.0-M4&sort=published>
+<!-- * Scaladex: <https://index.scala-lang.org/search?platform=sbt2.0.0-M4&q=*> -->
 
 ## sbt plugins
 
@@ -206,6 +193,19 @@ In other words, until the final 2.0.0 comes out, we'd be regularly burning down 
 - https://gist.github.com/eed3si9n/ea4ceef0c5e5c07d6e62c87bea029f88
 - [sbt 1.x plugins on Scaladex](https://index.scala-lang.org/search?platforms=sbt1.0)
 - See also <https://www.scala-sbt.org/2.x/docs/en/changes/migrating-from-sbt-1.x.html>
+
+### sbt 2.0.0-M3
+
+* Release Notes: <https://eed3si9n.com/sbt-2.0.0-M3>
+* Back publising: <https://eed3si9n.com/back-publishing-actually>
+* Scaladex: <https://index.scala-lang.org/search?platform=sbt2.0.0-M3&q=*>
+* Maven Central: <https://central.sonatype.com/search?q=sbt2.0.0-M3>
+
+### sbt 2.0.0-M2
+
+* Release Notes: <https://eed3si9n.com/sbt-2.0.0-beta>
+* Scaladex: <https://index.scala-lang.org/search?platform=sbt2.0.0-M2&q=*>
+* Maven Central: <https://central.sonatype.com/search?q=sbt2.0.0-M2>
 
 ### dependency trees
 
