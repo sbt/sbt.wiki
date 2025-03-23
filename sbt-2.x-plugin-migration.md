@@ -7,9 +7,9 @@ In other words, until the final 2.0.0 comes out, we'd be regularly burning down 
 ## sbt 2.0.0-M4
 
 * Release Notes: <https://eed3si9n.com/sbt-2.0.0-M4>
-* Back publising: <https://eed3si9n.com/back-publishing-actually>
+* Back publishing: <https://eed3si9n.com/back-publishing-actually>
+* Scaladex: <https://index.scala-lang.org/search?platform=sbt2.0.0-M4&q=*>
 * Maven Central: <https://central.sonatype.com/search?q=sbt2.0.0-M4&sort=published>
-<!-- * Scaladex: <https://index.scala-lang.org/search?platform=sbt2.0.0-M4&q=*> -->
 
 ## sbt plugins
 
