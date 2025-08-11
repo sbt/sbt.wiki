@@ -1,8 +1,11 @@
-### ⚠️ Disclaimer
+Releasing plugins against sbt 2.0.0-RC2 onwards will release to sbt 2.x ecosystem.
 
-While sbt 2.x is in its beta (`2.0.0-Mx`), which we hope to release at some regular cadence, we do not promise to keep
-the compatibility.
-In other words, until the final 2.0.0 comes out, we'd be regularly burning down the 2.x plugin ecosystem.
+## sbt 2.0.0-RC2
+
+* Release Notes: <https://eed3si9n.com/sbt-2.0.0-RC2>
+* Back publishing: <https://eed3si9n.com/back-publishing-actually>
+* Scaladex: <https://index.scala-lang.org/search?platform=sbt2&q=*>
+* Maven Central: <https://central.sonatype.com/search?q=sbt2&sort=published>
 
 ## sbt 2.0.0-M4
 
