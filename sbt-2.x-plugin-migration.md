@@ -1,18 +1,13 @@
 Releasing plugins against sbt 2.0.0-RC2 onwards will release to sbt 2.x ecosystem.
 
+**Note**: Please update https://github.com/sbt/website/blob/develop/src/reference/community-plugins.md as well.
+
 ## sbt 2.0.0-RC2
 
 * Release Notes: <https://eed3si9n.com/sbt-2.0.0-RC2>
 * Back publishing: <https://eed3si9n.com/back-publishing-actually>
 * Scaladex: <https://index.scala-lang.org/search?platform=sbt2&q=*>
 * Maven Central: <https://central.sonatype.com/search?q=sbt2&sort=published>
-
-## sbt 2.0.0-M4
-
-* Release Notes: <https://eed3si9n.com/sbt-2.0.0-M4>
-* Back publishing: <https://eed3si9n.com/back-publishing-actually>
-* Scaladex: <https://index.scala-lang.org/search?platform=sbt2.0.0-M4&q=*>
-* Maven Central: <https://central.sonatype.com/search?q=sbt2.0.0-M4&sort=published>
 
 ## sbt plugins
 
@@ -199,6 +194,13 @@ Releasing plugins against sbt 2.0.0-RC2 onwards will release to sbt 2.x ecosyste
 - https://gist.github.com/eed3si9n/ea4ceef0c5e5c07d6e62c87bea029f88
 - [sbt 1.x plugins on Scaladex](https://index.scala-lang.org/search?platforms=sbt1.0)
 - See also <https://www.scala-sbt.org/2.x/docs/en/changes/migrating-from-sbt-1.x.html>
+
+## sbt 2.0.0-M4
+
+* Release Notes: <https://eed3si9n.com/sbt-2.0.0-M4>
+* Back publishing: <https://eed3si9n.com/back-publishing-actually>
+* Scaladex: <https://index.scala-lang.org/search?platform=sbt2.0.0-M4&q=*>
+* Maven Central: <https://central.sonatype.com/search?q=sbt2.0.0-M4&sort=published>
 
 ### sbt 2.0.0-M3
 
