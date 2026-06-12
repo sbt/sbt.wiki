@@ -2,9 +2,9 @@ Releasing plugins against sbt 2.0.0-RC3 onwards will release to sbt 2.x ecosyste
 
 **Note**: Please update https://github.com/sbt/website/blob/develop/src/reference/community-plugins.md as well.
 
-## sbt 2.0.0-RC13
+## sbt 2.0.0-RC16
 
-* Release Notes: <https://eed3si9n.com/sbt-2.0.0-RC13>
+* Release Notes: <https://eed3si9n.com/sbt-2.0.0-RC16>
 * Back publishing: <https://eed3si9n.com/back-publishing-actually>
 * Scaladex: <https://index.scala-lang.org/search?platform=sbt2&q=*>
 * Maven Central: <https://central.sonatype.com/search?q=sbt2&sort=published>
